@@ -1,2 +1,11 @@
-# rho-symbol-notes
-Notes on typing and using the rho symbol in science and documents
+# Rho Symbol Notes: ρ in Science, Statistics, and Typing
+
+Rho is a Greek letter with a split personality. Lowercase rho, ρ, is a working symbol in physics, engineering, statistics, and finance. Uppercase Rho, Ρ, looks so much like a Latin capital P that many readers cannot tell them apart on screen. That resemblance is harmless in a printed formula with context, but it becomes a problem when text is copied, searched, indexed, or read aloud by software that announces character names.
+
+In physics, ρ commonly denotes density, especially mass density, and in electromagnetism it can represent resistivity or charge density depending on the field. In fluid mechanics, density appears in equations for pressure and buoyancy, so a missing or wrong rho changes the meaning of a derivation. In statistics, the Greek letter rho is often used for a population correlation coefficient, while the Latin letter r is used for a sample correlation. That distinction is a convention many textbooks rely on, and swapping the characters quietly breaks it.
+
+Typing rho accurately is easier when you think in Unicode rather than appearance. Lowercase rho is U+03C1 and uppercase Rho is U+03A1. In HTML, the named entities &rho; and &Rho; are readable and dependable. In LaTeX, \rho produces the lowercase form, which is why so many research notes use it without thinking about keyboards at all. On a Mac, the Character Viewer search for "rho" inserts the correct glyph. On Windows, the symbol panel opened with Windows key + period, or the Character Map, avoids guessing at Alt codes on a laptop keyboard. On Linux, a compose sequence or Unicode input method can be configured once and reused.
+
+A few proofreading checks prevent most errors. First, zoom in: lowercase rho has a descender-like tail in many fonts, while the Latin letter p sits differently in formulas. Second, check units and definitions near the symbol; density should be introduced with units such as kilograms per cubic meter. Third, when you paste from a PDF, verify that rho did not become the letter p, a paragraph mark, or a private-use character that only displays in one font.
+
+For copy-ready variants and code references, this [overview of rho and how to type it](https://keyandtool.com/symbols/rho-symbol/) is a useful companion to these notes. Keeping a short symbol glossary for each project, with the name, glyph, Unicode point, and meaning in that project, is a simple habit that saves collaborators from guessing and keeps documents consistent from draft to publication.
